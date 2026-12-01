@@ -6,113 +6,114 @@
 
     <title>پروژه دوم | فرم تماس</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+   <style>
+    * {
+        box-sizing: border-box;
+    }
 
+    body {
+        margin: 0;
+        padding: 40px 20px;
+        background-color: #F2EBDD;
+        font-family: Tahoma, sans-serif;
+        color: #292727;
+    }
+
+    .contact-card {
+        max-width: 500px;
+        margin: 30px auto;
+        padding: 30px;
+        background-color: #FFFDF8;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+        color: #173B70;
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .description {
+        text-align: center;
+        line-height: 2;
+        color: #666;
+    }
+
+    label {
+        display: block;
+        margin-top: 18px;
+        font-weight: bold;
+        color: #123C42;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        margin-top: 8px;
+        padding: 12px;
+        border: 1px solid #D8D0BE;
+        border-radius: 10px;
+        font-family: Tahoma, sans-serif;
+        font-size: 15px;
+    }
+
+    input:focus,
+    textarea:focus {
+        outline: none;
+        border-color: #123C42;
+        box-shadow: 0 0 0 3px rgba(18, 60, 66, 0.15);
+    }
+
+    button,
+    .back-link {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 13px 22px;
+        border: none;
+        border-radius: 10px;
+        background-color: #123C42;
+        color: white;
+        font-family: Tahoma, sans-serif;
+        font-size: 15px;
+        text-decoration: none;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover,
+    .back-link:hover {
+        background-color: #173B70;
+        transform: translateY(-2px);
+    }
+
+    #form-status {
+        line-height: 1.9;
+        font-weight: bold;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    @media (max-width: 600px) {
         body {
-            margin: 0;
-            padding: 40px 20px;
-            background-color: #f0f4ff;
-            font-family: Tahoma, sans-serif;
-            color: #333;
+            padding: 20px 12px;
         }
 
         .contact-card {
-            max-width: 500px;
-            margin: 30px auto;
-            padding: 30px;
-            background-color: white;
-            border-radius: 20px;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            padding: 22px 18px;
         }
 
         h1 {
-            color: #6c4cf1;
-            text-align: center;
-            font-size: 28px;
+            font-size: 24px;
         }
-
-        .description {
-            text-align: center;
-            line-height: 2;
-            color: #666;
-        }
-
-        label {
-            display: block;
-            margin-top: 18px;
-            font-weight: bold;
-        }
-
-        input,
-        textarea {
-            width: 100%;
-            margin-top: 8px;
-            padding: 12px;
-            border: 1px solid #d8d4eb;
-            border-radius: 10px;
-            font-family: Tahoma, sans-serif;
-            font-size: 15px;
-        }
-
-        input:focus,
-        textarea:focus {
-            outline: none;
-            border-color: #6c4cf1;
-            box-shadow: 0 0 0 3px rgba(108, 76, 241, 0.15);
-        }
-
-        button,
-        .back-link {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 13px 22px;
-            border: none;
-            border-radius: 10px;
-            background-color: #6c4cf1;
-            color: white;
-            font-family: Tahoma, sans-serif;
-            font-size: 15px;
-            text-decoration: none;
-            cursor: pointer;
-            transition: 0.3s;
-        }
-
-        button:hover,
-        .back-link:hover {
-            background-color: #4c30c9;
-            transform: translateY(-2px);
-        }
-
-        #form-status {
-            line-height: 1.9;
-            font-weight: bold;
-            text-align: center;
-            border-radius: 10px;
-        }
-
-        @media (max-width: 600px) {
-            body {
-                padding: 20px 12px;
-            }
-
-            .contact-card {
-                padding: 22px 18px;
-            }
-
-            h1 {
-                font-size: 24px;
-            }
-        }
-    </style>
+    }
+</style>
 </head>
 
 <body>
 
     <main class="contact-card">
-        <h1>💌 فرم تماس با من</h1>
+       <h1>✉️ فرم تماس با من</h1>
 
         <p class="description">
             خوشحال می‌شم پیامت رو بخونم!
@@ -163,7 +164,7 @@
                 required
             ></textarea>
 
-            <button type="submit">بررسی و ثبت پیام 💜</button>
+            <button type="submit">بررسی و ثبت پیام ✨</button>
         </form>
 
         <p id="form-status" aria-live="polite"></p>
@@ -187,7 +188,7 @@ contactForm.addEventListener("submit", async function(event) {
     const message = document.getElementById("message").value.trim();
 
     if (!name || !email || !message) {
-        formStatus.textContent = "لطفاً همه کادرها رو پر کن 💜";
+       formStatus.textContent = "لطفاً همه کادرها رو پر کن 🌿";
         formStatus.style.color = "#c0392b";
         formStatus.style.backgroundColor = "#fee2e2";
         formStatus.style.padding = "12px";
@@ -195,8 +196,8 @@ contactForm.addEventListener("submit", async function(event) {
     }
 
     formStatus.textContent = "در حال ارسال پیام...";
-    formStatus.style.color = "#6c4cf1";
-    formStatus.style.backgroundColor = "#eee9ff";
+    formStatus.style.color = "#123C42";
+    formStatus.style.backgroundColor = "#E8F0ED";
     formStatus.style.padding = "12px";
 
     try {
